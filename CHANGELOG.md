@@ -8,6 +8,7 @@
 
 ### 📦️ Dependency
 
+- Update mcr.microsoft.com/devcontainers/base Docker tag to v2.2.6 [[#373](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/373)]
 - Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.4.1 [[#372](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/372)]
 
 ## [0.8.7](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.7) - 2026-11-11
