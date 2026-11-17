@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-11-17
+
+### ❤️ Thanks to all contributors! ❤️
+
+@renovate-bot
+
+### 📦️ Dependency
+
+- Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.4.1 [[#372](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/372)]
+
 ## [0.8.7](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.7) - 2026-11-11
 
 ### ❤️ Thanks to all contributors! ❤️
