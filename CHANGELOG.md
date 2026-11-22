@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-11-19
+## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-11-22
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -8,6 +8,7 @@
 
 ### 📦️ Dependency
 
+- Update mcr.microsoft.com/devcontainers/base Docker tag to v2.2.7 [[#376](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/376)]
 - Update module github.com/go-co-op/gocron/v2 to v2.23.2 [[#375](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/375)]
 - Update mcr.microsoft.com/devcontainers/base Docker tag to v2.2.6 [[#373](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/373)]
 - Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.4.1 [[#372](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/372)]
