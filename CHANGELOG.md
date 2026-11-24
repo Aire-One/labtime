@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-11-23
+## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-11-24
 
 ### ❤️ Thanks to all contributors! ❤️
 
