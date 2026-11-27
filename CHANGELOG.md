@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-11-26
+## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-11-27
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -8,6 +8,7 @@
 
 ### 📦️ Dependency
 
+- Update woodpeckerci/woodpecker-cli Docker tag to v3.21.0 [[#379](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/379)]
 - Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.5.2 [[#378](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/378)]
 - Update davidanson/markdownlint-cli2 Docker tag to v0.24.2 [[#371](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/371)]
 - Update mcr.microsoft.com/devcontainers/base Docker tag to v2.2.7 [[#376](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/376)]
