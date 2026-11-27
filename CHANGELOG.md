@@ -8,6 +8,7 @@
 
 ### 📦️ Dependency
 
+- Update renovate/renovate Docker tag to v45 [[#380](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/380)]
 - Update woodpeckerci/woodpecker-cli Docker tag to v3.21.0 [[#379](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/379)]
 - Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.5.2 [[#378](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/378)]
 - Update davidanson/markdownlint-cli2 Docker tag to v0.24.2 [[#371](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/371)]
