@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-11-27
+## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-12-08
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -8,6 +8,7 @@
 
 ### 📦️ Dependency
 
+- Update ghcr.io/hadolint/hadolint Docker tag to v2.16.1 [[#381](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/381)]
 - Update renovate/renovate Docker tag to v45 [[#380](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/380)]
 - Update woodpeckerci/woodpecker-cli Docker tag to v3.21.0 [[#379](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/379)]
 - Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.5.2 [[#378](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/378)]
