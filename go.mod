@@ -1,6 +1,6 @@
 module aireone.xyz/labtime
 
-go 1.27.4
+go 1.27.5
 
 require (
 	github.com/docker/docker v28.5.2+incompatible
