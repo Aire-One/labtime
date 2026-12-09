@@ -8,6 +8,7 @@
 
 ### 📦️ Dependency
 
+- Update ghcr.io/devcontainers/features/docker-in-docker Docker tag to v4.1.4 [[#382](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/382)]
 - Update golang to v1.27.5 [[#383](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/383)]
 - Update ghcr.io/hadolint/hadolint Docker tag to v2.16.1 [[#381](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/381)]
 - Update renovate/renovate Docker tag to v45 [[#380](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/380)]
