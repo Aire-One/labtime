@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-12-09
+## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-12-10
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -8,6 +8,7 @@
 
 ### 📦️ Dependency
 
+- Update golangci-lint to v2.16.0 [[#384](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/384)]
 - Update ghcr.io/devcontainers/features/docker-in-docker Docker tag to v4.1.4 [[#382](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/382)]
 - Update golang to v1.27.5 [[#383](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/383)]
 - Update ghcr.io/hadolint/hadolint Docker tag to v2.16.1 [[#381](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/381)]
