@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-12-10
+## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-12-11
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -8,6 +8,7 @@
 
 ### 📦️ Dependency
 
+- Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.7.0 [[#385](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/385)]
 - Update golangci-lint to v2.16.0 [[#384](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/384)]
 - Update ghcr.io/devcontainers/features/docker-in-docker Docker tag to v4.1.4 [[#382](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/382)]
 - Update golang to v1.27.5 [[#383](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/383)]
