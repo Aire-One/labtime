@@ -22,8 +22,7 @@ yamllint:
 
 .PHONY: markdownlint
 markdownlint:
-	echo SKIPPED
-# 	markdownlint-cli2 **/*.md
+	markdownlint-cli2 **/*.md
 
 .PHONY: cspell
 cspell:
