@@ -1,6 +1,6 @@
 # Changelog
 
-## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-12-11
+## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-12-12
 
 ### ❤️ Thanks to all contributors! ❤️
 
@@ -24,6 +24,7 @@
 
 ### Misc
 
+- chore/maintenance-261212 [[#386](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/386)]
 - fix(devcontainer): install node feature [[#377](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/377)]
 
 ## [0.8.7](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.7) - 2026-11-11
