@@ -1,5 +1,32 @@
 # Changelog
 
+## [0.8.8](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.8) - 2026-12-12
+
+### ❤️ Thanks to all contributors! ❤️
+
+@Aire-One, @renovate-bot
+
+### 📦️ Dependency
+
+- Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.7.0 [[#385](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/385)]
+- Update golangci-lint to v2.16.0 [[#384](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/384)]
+- Update ghcr.io/devcontainers/features/docker-in-docker Docker tag to v4.1.4 [[#382](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/382)]
+- Update golang to v1.27.5 [[#383](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/383)]
+- Update ghcr.io/hadolint/hadolint Docker tag to v2.16.1 [[#381](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/381)]
+- Update renovate/renovate Docker tag to v45 [[#380](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/380)]
+- Update woodpeckerci/woodpecker-cli Docker tag to v3.21.0 [[#379](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/379)]
+- Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.5.2 [[#378](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/378)]
+- Update davidanson/markdownlint-cli2 Docker tag to v0.24.2 [[#371](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/371)]
+- Update mcr.microsoft.com/devcontainers/base Docker tag to v2.2.7 [[#376](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/376)]
+- Update module github.com/go-co-op/gocron/v2 to v2.23.2 [[#375](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/375)]
+- Update mcr.microsoft.com/devcontainers/base Docker tag to v2.2.6 [[#373](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/373)]
+- Update ghcr.io/streetsidesoftware/cspell Docker tag to v10.4.1 [[#372](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/372)]
+
+### Misc
+
+- chore/maintenance-261212 [[#386](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/386)]
+- fix(devcontainer): install node feature [[#377](https://forgejo.aireone.xyz/Aire-One/labtime/pulls/377)]
+
 ## [0.8.7](https://forgejo.aireone.xyz/Aire-One/labtime/releases/tag/v0.8.7) - 2026-11-11
 
 ### ❤️ Thanks to all contributors! ❤️
